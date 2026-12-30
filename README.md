@@ -8,7 +8,7 @@ An automated pipeline that takes a code change from GitHub, builds it with AWS C
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-automated-brightgreen)
 ![GitHub](https://img.shields.io/badge/Source-GitHub-181717)
 
-> Guided project built with [NextWork](https://nextwork.ai). Project link: [View Project](https://nextwork.ai/projects/7ade5e2f-0020-55fb-9bba-abede6ce1de9)
+Project link: [View Project](https://nextwork.ai/projects/7ade5e2f-0020-55fb-9bba-abede6ce1de9)
 
 ---
 
@@ -196,6 +196,4 @@ Delete these when you are done:
 **Imayavarman Senthilkumar**
 Email: i.varman.work@gmail.com
 
----
 
-*Built with [NextWork](https://nextwork.ai)*
